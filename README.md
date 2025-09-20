@@ -38,9 +38,14 @@ Titanic_SVM_Project/
 - **Fare distribution:** higher fares linked with higher survival.  
 
 📊 Visualizations:  
-- Bar plot: Survival vs Class  
-- Bar plot: Survival vs Sex  
-- Histogram: Age distribution by Survival  
+#### Survival by Class
+![Survival by Class](plots/survival_by_class.png)
+
+#### Survival by Sex
+![Survival by Sex](plots/survival_by_sex.png)
+
+#### Survival by Age
+![Survival by Age](plots/survival_by_age.png)
 
 ---
 
@@ -81,9 +86,5 @@ AUC: 0.85
 
 
 📊 Visualizations
-
-Confusion Matrix Heatmap
-
-ROC Curve with AUC
 
 Survival Distribution by Age, Sex, and Class
