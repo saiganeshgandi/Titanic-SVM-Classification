@@ -1,4 +1,3 @@
-# 🚢 Titanic Survival Prediction with SVM  
 
 This project applies **Support Vector Machines (SVM)** in R to predict whether a passenger survived the Titanic disaster. The dataset comes from the [Kaggle Titanic Competition](https://www.kaggle.com/competitions/titanic), one of the most popular beginner-friendly machine learning challenges.  
 
